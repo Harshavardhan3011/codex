@@ -1,0 +1,147 @@
+[
+  {
+    "code": "fse",
+    "name": "AI-Powered Full Stack Engineering",
+    "curriculum": [
+      "HTML, CSS & JavaScript",
+      "TypeScript",
+      "React.js",
+      "Next.js",
+      "Python",
+      "Node.js",
+      "Backend Development",
+      "REST APIs",
+      "Database Management",
+      "Authentication Systems",
+      "AI Integration",
+      "Git & GitHub",
+      "Cloud Deployment",
+      "Practical Full-Stack Projects"
+    ],
+    "questions": [
+      "Which programming languages do you know?",
+      "Have you learned HTML, CSS or JavaScript?",
+      "Do you have backend development experience?",
+      "Have you worked with databases?",
+      "Have you developed any websites or applications?",
+      "Why are you interested in full-stack development?"
+    ],
+    "description": "Build end-to-end AI-powered web applications with modern full stack technologies."
+  },
+  {
+    "code": "aia",
+    "name": "Agentic AI & Intelligent Automation",
+    "curriculum": [
+      "Python Programming",
+      "Artificial Intelligence",
+      "Machine Learning Fundamentals",
+      "Generative AI",
+      "Large Language Models",
+      "Prompt Engineering",
+      "AI Agents",
+      "Multi-Agent Systems",
+      "RAG Applications",
+      "AI API Integrations",
+      "n8n Automation",
+      "Intelligent Workflows",
+      "AI Chatbots",
+      "Practical AI Projects"
+    ],
+    "questions": [
+      "Do you have Python programming knowledge?",
+      "What is your understanding of artificial intelligence?",
+      "Have you used AI models or APIs?",
+      "Have you created any automated workflows?",
+      "Have you developed any AI applications?",
+      "Why do you want to learn agentic AI?"
+    ],
+    "description": "Explore intelligent agents, generative AI and real-world automation workflows."
+  },
+  {
+    "code": "cse",
+    "name": "Cyber Defence & Security Engineering",
+    "curriculum": [
+      "Networking Fundamentals",
+      "Linux Systems",
+      "Cybersecurity Fundamentals",
+      "Ethical Hacking",
+      "Web Application Security",
+      "API Security",
+      "Vulnerability Assessment",
+      "Authorized Penetration Testing",
+      "Network Security",
+      "SOC Fundamentals",
+      "Digital Forensics",
+      "Security Monitoring",
+      "Defensive Security",
+      "Practical Authorized Security Labs"
+    ],
+    "questions": [
+      "Do you have basic networking knowledge?",
+      "Have you used Linux operating systems?",
+      "What is your understanding of cybersecurity?",
+      "Have you used security tools in authorized environments?",
+      "Why are you interested in cybersecurity?",
+      "Do you agree to follow responsible security practices?"
+    ],
+    "description": "Develop defensive security skills through authorized, practical security labs."
+  },
+  {
+    "code": "dia",
+    "name": "Data Intelligence & Analytics",
+    "curriculum": [
+      "Python Programming",
+      "SQL",
+      "Data Science Fundamentals",
+      "Statistics",
+      "Pandas",
+      "NumPy",
+      "Data Cleaning",
+      "Data Processing",
+      "Exploratory Data Analysis",
+      "Data Visualization",
+      "Power BI",
+      "Predictive Analytics",
+      "Interactive Dashboards",
+      "Practical Data Analytics Projects"
+    ],
+    "questions": [
+      "Do you have Python knowledge?",
+      "Have you worked with databases or SQL?",
+      "Are you familiar with basic statistics?",
+      "Have you worked with datasets?",
+      "Have you used Excel or Power BI?",
+      "Why are you interested in data analytics?"
+    ],
+    "description": "Turn raw data into meaningful insights, visualizations and decisions."
+  },
+  {
+    "code": "cde",
+    "name": "Cloud & DevOps Engineering",
+    "curriculum": [
+      "Linux",
+      "Git & GitHub",
+      "Cloud Computing",
+      "AWS Fundamentals",
+      "Docker",
+      "Kubernetes Fundamentals",
+      "CI/CD Pipelines",
+      "GitHub Actions",
+      "Server Configuration",
+      "Cloud Deployment",
+      "Infrastructure Monitoring",
+      "Backup & Recovery",
+      "Cloud Security",
+      "Practical DevOps Projects"
+    ],
+    "questions": [
+      "Have you used Linux?",
+      "Do you know Git or GitHub?",
+      "Are you familiar with cloud computing?",
+      "Have you deployed any applications?",
+      "Do you have containerization knowledge?",
+      "Why are you interested in cloud and DevOps?"
+    ],
+    "description": "Build, deploy and monitor applications with modern cloud infrastructure."
+  }
+]

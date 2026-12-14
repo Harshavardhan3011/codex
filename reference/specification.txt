@@ -1,0 +1,856 @@
+# CODEXA AGENCY — INTERNSHIP APPLICATION PORTAL
+
+| Website Information | Details |
+|---|---|
+| Website Name | CodeXa Internship |
+| Domain | `apply.codxa-agency.online` |
+| Tagline | Learn. Build. Deploy. Grow. |
+| Website Purpose | Internship Applications & Selection |
+| Internship Mode | Remote |
+| Internship Duration | 2 Months |
+| Available Domains | 5 |
+| Administration | `admin.codxa-agency.online` |
+| Selected Intern Portal | `intern.codxa-agency.online` |
+| Official Email | internship@codxa-agency.online |
+
+Ee website lo student internship domain select cheskovadam nunchi application, assessment, selection, payment, offer letter and intern account activation varaku complete process untundi.
+
+**Prati domain ki separate application form undali. Complete website controls Admin Dashboard nunchi operate avvali.**
+
+---
+
+# 01. Public Website Pages
+
+| Page | Information |
+|---|---|
+| Home | Internship introduction and admission status |
+| About Internship | Program details and objectives |
+| Internship Domains | All five internship domains |
+| Domain Details | Individual domain curriculum and benefits |
+| Available Batches | Upcoming and open batches |
+| Eligibility | Application requirements |
+| Benefits | Training, tools and learning opportunities |
+| Selection Process | Complete selection procedure |
+| Fee Structure | Applicable charges |
+| Certification | Certificate requirements |
+| FAQs | Frequently asked questions |
+| Contact | Internship support |
+| Policies | Terms, privacy and refund policies |
+| Login | Existing applicant login |
+| Track Application | Application progress |
+
+# 02. Internship Domains
+
+## Domain 01 — AI-Powered Full Stack Engineering
+
+**Domain Code:** FSE  
+**Duration:** 2 Months  
+**Application Route:** `/apply/fse`
+
+### Technologies & Curriculum
+
+- HTML, CSS & JavaScript
+- TypeScript
+- React.js
+- Next.js
+- Python
+- Node.js
+- Backend Development
+- REST APIs
+- Database Management
+- Authentication Systems
+- AI Integration
+- Git & GitHub
+- Cloud Deployment
+- Practical Full-Stack Projects
+
+**Button:** Apply for Full Stack Engineering
+
+## Domain 02 — Agentic AI & Intelligent Automation
+
+**Domain Code:** AIA  
+**Duration:** 2 Months  
+**Application Route:** `/apply/aia`
+
+### Technologies & Curriculum
+
+- Python Programming
+- Artificial Intelligence
+- Machine Learning Fundamentals
+- Generative AI
+- Large Language Models
+- Prompt Engineering
+- AI Agents
+- Multi-Agent Systems
+- RAG Applications
+- AI API Integrations
+- n8n Automation
+- Intelligent Workflows
+- AI Chatbots
+- Practical AI Projects
+
+**Button:** Apply for Agentic AI & Automation
+
+## Domain 03 — Cyber Defence & Security Engineering
+
+**Domain Code:** CSE  
+**Duration:** 2 Months  
+**Application Route:** `/apply/cse`
+
+### Technologies & Curriculum
+
+- Networking Fundamentals
+- Linux Systems
+- Cybersecurity Fundamentals
+- Ethical Hacking
+- Web Application Security
+- API Security
+- Vulnerability Assessment
+- Authorized Penetration Testing
+- Network Security
+- SOC Fundamentals
+- Digital Forensics
+- Security Monitoring
+- Defensive Security
+- Practical Authorized Security Labs
+
+**Button:** Apply for Cyber Defence & Security Engineering
+
+## Domain 04 — Data Intelligence & Analytics
+
+**Domain Code:** DIA  
+**Duration:** 2 Months  
+**Application Route:** `/apply/dia`
+
+### Technologies & Curriculum
+
+- Python Programming
+- SQL
+- Data Science Fundamentals
+- Statistics
+- Pandas
+- NumPy
+- Data Cleaning
+- Data Processing
+- Exploratory Data Analysis
+- Data Visualization
+- Power BI
+- Predictive Analytics
+- Interactive Dashboards
+- Practical Data Analytics Projects
+
+**Button:** Apply for Data Intelligence & Analytics
+
+## Domain 05 — Cloud & DevOps Engineering
+
+**Domain Code:** CDE  
+**Duration:** 2 Months  
+**Application Route:** `/apply/cde`
+
+### Technologies & Curriculum
+
+- Linux
+- Git & GitHub
+- Cloud Computing
+- AWS Fundamentals
+- Docker
+- Kubernetes Fundamentals
+- CI/CD Pipelines
+- GitHub Actions
+- Server Configuration
+- Cloud Deployment
+- Infrastructure Monitoring
+- Backup & Recovery
+- Cloud Security
+- Practical DevOps Projects
+
+**Button:** Apply for Cloud & DevOps Engineering
+
+# 03. Individual Domain Pages
+
+Prati domain ki dedicated information page undali.
+
+| Information | Details |
+|---|---|
+| Domain Name | Official internship domain |
+| Description | Complete domain introduction |
+| Curriculum | Module-wise learning syllabus |
+| Technologies | Tools and programming languages |
+| Duration | Internship duration |
+| Skill Level | Beginner or intermediate requirements |
+| Eligibility | Who can apply |
+| Learning Outcomes | Expected technical skills |
+| Practical Projects | Projects covered during training |
+| Mentorship | Assigned mentor information |
+| Available Batches | Open batches |
+| Available Seats | Live seat availability |
+| Application Deadline | Date and countdown |
+| Fees | Domain-specific charges |
+| Benefits | Confirmed internship benefits |
+| Certification | Completion requirements |
+| Admission Status | Open / Closed / Upcoming |
+| Apply Button | Domain-specific application |
+
+---
+
+# 04. Registration & Login
+
+Students application start cheyadaniki authentication complete cheyali.
+
+| Feature | Availability |
+|---|---|
+| Google Sign-In | Yes |
+| Email Registration | Yes |
+| Email OTP Verification | Yes |
+| Email & Password Login | Yes |
+| Forgot Password | Yes |
+| Two-Factor Authentication | Supported |
+| Existing CodeXa Account | Supported |
+| Secure Session Management | Yes |
+| Logout | Yes |
+
+Centralized account system use cheyali. Already CodeXa account unna student malli separate account create cheyalsina avasaram ledhu.
+
+# 05. Complete Application Form
+
+**Prati domain ki seven-step application form undali.** Student select chesina domain automatic ga lock avvali.
+
+## Step 01 — Personal Information
+
+| Field | Requirement |
+|---|---|
+| Full Name | Required |
+| Email Address | Required & Verified |
+| Mobile Number | Required |
+| WhatsApp Number | Optional |
+| Country | Required |
+| State | Required |
+| District / City | Required |
+| Preferred Communication Language | Required |
+
+## Step 02 — Educational Information
+
+| Field | Requirement |
+|---|---|
+| College / University Name | Required |
+| College Roll Number | Where applicable |
+| Qualification | Required |
+| Degree | Required |
+| Branch / Department | Required |
+| Academic Year | Required |
+| Current Semester | Where applicable |
+| Graduation Year | Required |
+| CGPA / Percentage | Optional |
+| Current Student / Graduate | Required |
+| College ID Proof | If verification requires it |
+
+## Step 03 — Technical Information
+
+| Field | Requirement |
+|---|---|
+| Programming Languages Known | Required |
+| Technical Skills | Required |
+| Experience Level | Required |
+| Previous Internship Experience | Optional |
+| Previous Projects | Optional |
+| Project Links | Optional |
+| GitHub Profile | Optional |
+| LinkedIn Profile | Optional |
+| Portfolio Website | Optional |
+| Technical Certifications | Optional |
+
+**Experience Levels:** Complete Beginner, Beginner, Intermediate, Advanced.
+
+## Step 04 — Domain-Specific Questions
+
+Prati domain ki separate questions undali. Beginners ki experience lekapoyina apply chese opportunity undali, domain eligibility prakaram.
+
+| FSE — Full Stack Engineering | Questions |
+|---|---|
+| Programming | Which programming languages do you know? |
+| Frontend | Have you learned HTML, CSS or JavaScript? |
+| Backend | Do you have backend development experience? |
+| Database | Have you worked with databases? |
+| Projects | Have you developed any websites or applications? |
+| Interest | Why are you interested in full-stack development? |
+
+| AIA — Agentic AI | Questions |
+|---|---|
+| Python | Do you have Python programming knowledge? |
+| AI | What is your understanding of artificial intelligence? |
+| LLMs | Have you used AI models or APIs? |
+| Automation | Have you created any automated workflows? |
+| Projects | Have you developed any AI applications? |
+| Interest | Why do you want to learn agentic AI? |
+
+| CSE — Cyber Defence | Questions |
+|---|---|
+| Networking | Do you have basic networking knowledge? |
+| Linux | Have you used Linux operating systems? |
+| Security | What is your understanding of cybersecurity? |
+| Tools | Have you used security tools in authorized environments? |
+| Interest | Why are you interested in cybersecurity? |
+| Ethics | Do you agree to follow responsible security practices? |
+
+| DIA — Data Intelligence | Questions |
+|---|---|
+| Python | Do you have Python knowledge? |
+| SQL | Have you worked with databases or SQL? |
+| Mathematics | Are you familiar with basic statistics? |
+| Analytics | Have you worked with datasets? |
+| Visualization | Have you used Excel or Power BI? |
+| Interest | Why are you interested in data analytics? |
+
+| CDE — Cloud & DevOps | Questions |
+|---|---|
+| Linux | Have you used Linux? |
+| Git | Do you know Git or GitHub? |
+| Cloud | Are you familiar with cloud computing? |
+| Deployment | Have you deployed any applications? |
+| Docker | Do you have containerization knowledge? |
+| Interest | Why are you interested in cloud and DevOps? |
+
+Questions anni Admin Dashboard nunchi add, edit, remove or required/optional ga configure cheyagalagali.
+
+## Step 05 — Availability & Preferences
+
+| Field | Requirement |
+|---|---|
+| Selected Internship Domain | Automatically Selected |
+| Preferred Batch | Required |
+| Daily Available Hours | Required |
+| Preferred Session Time | Required |
+| Laptop / Desktop Availability | Required |
+| Internet Availability | Required |
+| Preferred Learning Language | Required |
+| Availability for Live Sessions | Required |
+| College Examination Schedule | Optional |
+| Reason for Joining CodeXa | Required |
+| Internship Expectations | Required |
+| Career Goals | Optional |
+
+## Step 06 — Document Upload
+
+| Document | Requirement |
+|---|---|
+| Resume PDF | Required |
+| College ID Proof | If required |
+| Technical Certificates | Optional |
+| Project Portfolio | Optional |
+| Passport-size Photograph | After selection |
+
+Document upload system lo file preview, replacement, file size validation and secure storage undali.
+
+Aadhaar, PAN, bank details collect cheyakudadhu. Physical ID card delivery address selection ayyaka maatrame collect cheyali.
+
+## Step 07 — Review & Final Submission
+
+Complete application preview, domain confirmation, batch confirmation, uploaded document verification, internship fee acknowledgement, information accuracy declaration, privacy policy and internship terms acceptance.
+
+Final submit chesaka unique application ID generate avvali.
+
+**Example:** `CXA-APP-FSE-2026-0001`
+
+Application draft automatic ga save avvali. Submission ayyaka admin permission unte maatrame edit cheyagalagali.
+
+---
+
+# 06. Application Open & Close Controls
+
+Prati domain independent ga operate avvali.
+
+| Control | Function |
+|---|---|
+| Global Applications | Open / Close all applications |
+| Domain Applications | Individual domain open/close |
+| Batch Admissions | Individual batch open/close |
+| Registration | Enable / Disable new registrations |
+| Scheduled Opening | Automatic opening |
+| Scheduled Closing | Automatic closing |
+| Emergency Pause | Temporarily stop applications |
+| Seat Limit | Domain and batch capacity |
+| Auto Close | Seats full ayyaka close |
+| Deadline Extension | Extend application period |
+| Waitlist | Enable / Disable |
+| Application Editing | Enable / Disable |
+| Domain Visibility | Show / Hide |
+| Custom Message | Application status announcement |
+| Maintenance Mode | Enable / Disable |
+
+### Domain Button Behaviour
+
+| Status | Button Display |
+|---|---|
+| OPEN | Apply Now |
+| CLOSED | Applications Closed |
+| UPCOMING | Opening Soon |
+| FULL | Seats Filled |
+| PAUSED | Temporarily Unavailable |
+| WAITLIST | Join Waitlist |
+| ALREADY APPLIED | Track Application |
+| ENROLLED | Go to Intern Dashboard |
+
+Admin website lo status change chesina ventane apply website lo reflect avvali.
+
+Applications close ayina existing applicants login, application tracking, interviews and assessments access cheyagalagali, respective stage enabled unte.
+
+# 07. Batch Management
+
+Admin dashboard nunchi multiple batches create and manage cheyagalagali.
+
+| Field | Details |
+|---|---|
+| Batch ID | Unique identifier |
+| Batch Name | Batch 01, Batch 02, etc. |
+| Available Domains | Assigned domains |
+| Application Opening Date | Configurable |
+| Application Closing Date | Configurable |
+| Internship Start Date | Configurable |
+| Internship End Date | Configurable |
+| Duration | Configurable |
+| Session Timings | Configurable |
+| Maximum Seats | Batch-wise capacity |
+| Domain Seats | Individual domain capacity |
+| Internship Fee | Batch-specific fee |
+| Mentor | Assigned mentor |
+| Eligibility | Batch-specific requirements |
+| Admission Status | Open / Closed / Upcoming |
+
+Batch dates, seats, fees and duration hardcode cheyakudadhu.
+
+---
+
+# 08. Eight-Stage Selection Process
+
+| Stage | Process |
+|---:|---|
+| 01 | Registration & Email Verification |
+| 02 | Application Submission |
+| 03 | Eligibility Screening |
+| 04 | Resume & Technical Profile Review |
+| 05 | Domain-Specific Technical Assessment |
+| 06 | Interview & Final Evaluation |
+| 07 | Selection & Payment Verification |
+| 08 | Offer Letter & Intern Account Activation |
+
+Prati stage complete ayyaka next stage unlock avvali. Admin ki authorized manual approval and exemption options undali, audit logs tho.
+
+# 09. Technical Assessment System
+
+Five domains ki five separate question banks maintain cheyali.
+
+| Feature | Details |
+|---|---|
+| MCQ Questions | Domain-based questions |
+| Aptitude | Logical reasoning |
+| Coding Questions | Practical programming |
+| Written Questions | Technical explanations |
+| Scenario Questions | Problem-solving |
+| Difficulty Levels | Easy, Medium, Hard |
+| Question Randomization | Different question sets |
+| Exam Timer | Configurable duration |
+| Auto Save | Automatically save answers |
+| Auto Submit | Time complete ayyaka submit |
+| Attempt Limits | Configurable |
+| Passing Marks | Domain-specific |
+| Result Evaluation | Automatic and manual |
+| Reassessment | Admin approval based |
+| Result Publishing | Admin controlled |
+| Exam Recovery | Connection issue ayithe resume support |
+
+Assessment start date, end date, marks, duration and availability admin dashboard nunchi configure cheyali.
+
+# 10. Interview System
+
+| Feature | Details |
+|---|---|
+| Interview Invitation | Email and dashboard |
+| Interview Slots | Available time slots |
+| Interview Type | Technical / HR / Final |
+| Interviewer | Assigned leadership member |
+| Meeting Link | Google Meet or approved platform |
+| Date & Time | Interview schedule |
+| Reminder | Automatic notifications |
+| Reschedule | Request with approval |
+| Interview Status | Scheduled / Completed / Cancelled |
+| Final Result | Admin-approved decision |
+
+Confidential interviewer notes applicants ki visible avvakudadhu.
+
+# 11. Selection Results
+
+| Status | Meaning |
+|---|---|
+| Selected | Candidate approved |
+| Rejected | Candidate not selected |
+| Waitlisted | Waiting for seat availability |
+| On Hold | Additional review required |
+| Correction Required | Application details update required |
+| Reassessment Required | Additional assessment required |
+
+Results publish ayyaka applicant ki official email and dashboard notification ravali.
+
+---
+
+# 12. Applicant Dashboard
+
+Student login ayyaka following modules undali.
+
+| No. | Module | Details |
+|---:|---|---|
+| 01 | Overview | Complete application summary |
+| 02 | My Application | Submitted application details |
+| 03 | Application Progress | Eight-stage progress tracker |
+| 04 | Internship Domain | Selected domain information |
+| 05 | Batch Details | Assigned batch |
+| 06 | Assessments | Available technical tests |
+| 07 | Assessment Results | Published marks and results |
+| 08 | Interview | Schedule and meeting links |
+| 09 | Documents | Uploaded documents |
+| 10 | Selection Status | Final selection result |
+| 11 | Payments | Fee and payment verification |
+| 12 | Offer Letter | View and download |
+| 13 | Onboarding | Intern account activation |
+| 14 | Notifications | Official updates |
+| 15 | Help & Support | Support requests |
+| 16 | Profile | Personal information |
+| 17 | Settings | Account preferences |
+| 18 | Security | Password, 2FA and active sessions |
+
+## Dashboard Overview
+
+Student login avvagane application ID, name, selected domain, batch, current stage, application progress, pending actions, upcoming assessment, interview details, selection status, payment status and recent notifications kanipinchali.
+
+## Application Progress Tracker
+
+```text
+01. Registration           COMPLETED
+02. Application            COMPLETED
+03. Eligibility Screening  COMPLETED
+04. Profile Review         IN PROGRESS
+05. Technical Assessment   LOCKED
+06. Interview              LOCKED
+07. Selection & Payment    LOCKED
+08. Onboarding             LOCKED
+```
+
+# 13. Internship Fee & Payments
+
+Existing internship fee structure:
+
+| Component | Amount |
+|---|---:|
+| Official Physical / Smart ID Card | ₹150 |
+| AI Developer Tools Pack | ₹300 |
+| **Total** | **₹450** |
+
+### Payment Features
+
+| Feature | Details |
+|---|---|
+| Payment Gateway | PayXa integration when ready |
+| UPI Payments | Supported |
+| Payment Order | Unique order ID |
+| Transaction Verification | Server-side verification |
+| Payment Proof | Authorized manual verification |
+| Payment Receipt | Downloadable receipt |
+| Payment Retry | Failed transaction retry |
+| Payment Reminder | Pending payment notifications |
+| Fee Waiver | Admin-authorized |
+| Refund Status | Refund tracking |
+| Duplicate Prevention | Prevent multiple payments |
+
+**Selected candidates ki maatrame payment unlock avvali.** Fee breakdown, actual benefits and refund conditions apply cheyadaniki mundhe clear ga display avvali.
+
+# 14. Offer Letter Generation
+
+Payment verified and final approval complete ayyaka official offer letter issue avvali.
+
+| Field | Details |
+|---|---|
+| Candidate Name | Full name |
+| Application ID | Unique reference |
+| Intern ID | Official CodeXa intern ID |
+| Domain | Selected internship domain |
+| Batch | Assigned batch |
+| Duration | Approved duration |
+| Internship Mode | Remote |
+| Start Date | Batch start |
+| End Date | Batch end |
+| Issue Date | Letter issued date |
+| Founder Signature | Ashu Chinthapalli |
+| HR Signature | R. Vyshnavi |
+| Agency Stamp | Official stamp |
+| QR Code | Document verification |
+| Official Logo | CodeXa CA monogram |
+
+PDF download, offer letter acceptance and verification system undali.
+
+# 15. Onboarding & Intern Account Activation
+
+```text
+Application Approved
+        ↓
+Technical Assessment Completed
+        ↓
+Interview Completed
+        ↓
+Final Selection
+        ↓
+Payment Verified
+        ↓
+Founder / HR Approval
+        ↓
+Unique Intern ID Generated
+        ↓
+Offer Letter Issued
+        ↓
+Offer Letter Accepted
+        ↓
+Intern Role Activated
+        ↓
+Redirect to intern.codxa-agency.online
+```
+
+Same applicant account intern account ga activate avvali. Duplicate user accounts create avvakudadhu.
+
+---
+
+# 16. Admin Dashboard Integration
+
+`admin.codxa-agency.online` lo following management modules undali.
+
+| Module | Administration Controls |
+|---|---|
+| Overview | Applications and admissions statistics |
+| Admission Controls | Open, close, pause and schedule |
+| Domains | Create, edit, hide and manage |
+| Batches | Create and configure batches |
+| Applicants | View, search, filter and review |
+| Application Forms | Configure fields and questions |
+| Eligibility | Manage eligibility criteria |
+| Screening | Approve or reject applications |
+| Assessments | Create, schedule and evaluate |
+| Question Banks | Domain-wise questions |
+| Interviews | Schedule and assign interviewers |
+| Selection | Select, reject and waitlist |
+| Payments | Fee settings and verification |
+| Offer Letters | Generate, approve and issue |
+| Onboarding | Activate intern accounts |
+| Notifications | Send individual or bulk notifications |
+| Support | Manage applicant support |
+| Website Content | Manage public information |
+| Reports | Export application reports |
+| Permissions | Role-based administration |
+| Audit Logs | Administrative action history |
+| Portal Settings | Feature controls and maintenance |
+
+**Apply website lo separate admin dashboard undakudadhu.**
+
+# 17. Leadership Permissions
+
+| Name | Role | Proposed Access |
+|---|---|---|
+| Ashu Chinthapalli | Founder | Complete control |
+| B. Sanjay | Co-Founder | Admissions and operations |
+| Katla Kishore | CEO | Executive monitoring and approvals |
+| G. Bhanu Prasad | Second CEO | Executive monitoring and approvals |
+| Amrutha Divvela | CTO | Technical assessments and evaluations |
+| R. Vyshnavi | HR | Applications, interviews and onboarding |
+| Varun Parlapalli | COO | Batch scheduling and operations |
+
+Founder individual permissions customize cheyagalagali. Andariki unrestricted administration access ivvakudadhu.
+
+# 18. Automatic Notifications
+
+| Event | Notification |
+|---|---|
+| Registration | Verification email |
+| Application Submitted | Application acknowledgement |
+| Application Under Review | Status update |
+| Correction Required | Correction request |
+| Shortlisted | Shortlisting notification |
+| Assessment Scheduled | Assessment invitation |
+| Assessment Deadline | Reminder |
+| Interview Scheduled | Interview invitation |
+| Interview Reminder | Scheduled reminder |
+| Selected | Selection confirmation |
+| Rejected | Final application result |
+| Payment Pending | Payment reminder |
+| Payment Verified | Payment confirmation |
+| Offer Letter Issued | Official document |
+| Onboarding Completed | Intern dashboard access |
+
+Email notifications ki **Resend**, along with in-app and optional browser push notifications use cheddam.
+
+---
+
+# 19. Database & Backend
+
+| System | Technology |
+|---|---|
+| Frontend | Next.js & TypeScript |
+| UI | Tailwind CSS |
+| Database | Existing Supabase PostgreSQL |
+| Authentication | Existing centralized authentication & Firebase Google Login |
+| File Storage | Private Supabase Storage |
+| Email | Resend |
+| Payments | PayXa integration |
+| Real-Time Updates | Supabase Realtime or existing API integration |
+| PDF Generation | Offer letters and receipts |
+| Hosting | Vercel or approved hosting platform |
+| Security | Server-side RBAC |
+
+### Database Modules
+
+Users, Applicant Profiles, Applications, Domains, Batches, Admission Settings, Application Forms, Application Stages, Documents, Question Banks, Assessments, Assessment Attempts, Interviews, Selection Results, Payments, Offer Letters, Intern Profiles, Notifications, Support Tickets, Permissions, Audit Logs and Portal Settings.
+
+Existing database schema inspect chesi necessary tables reuse cheyali.
+
+# 20. Security Requirements
+
+- Centralized secure authentication
+- Role-based access control
+- Email verification
+- Server-side application open/close validation
+- Duplicate application prevention
+- Secure resume and document storage
+- File upload validation
+- Rate limiting and CAPTCHA
+- Assessment session protection
+- Verified payment processing
+- Secure offer letter generation
+- Applicant data privacy
+- Individual account data isolation
+- Administrative audit logs
+- Database backups
+- Session expiration and device logout
+- Applicant data correction and deletion requests
+
+# 21. UI & Branding
+
+| Property | Design |
+|---|---|
+| Logo | Official glossy red and silver CA monogram |
+| Primary Colors | Crimson Red & Black |
+| Secondary Colors | Silver & White |
+| UI Style | Premium professional technology platform |
+| Icons | SVG icons |
+| Homepage | Animated internship presentation |
+| Domain Pages | Individual professional domain cards |
+| Application Form | Multi-step form with auto-save |
+| Dashboard | Clean sidebar-based dashboard |
+| Progress | Interactive application timeline |
+| Responsive | Desktop, tablet and mobile |
+| Theme | Dark mode and optional light mode |
+| Animations | Smooth professional transitions |
+| Loading | Skeleton loaders |
+| Status | Consistent status badges |
+
+Existing official CodeXa logo ni change or redesign cheyakudadhu.
+
+# 22. Website Routes
+
+```text
+apply.codxa-agency.online
+│
+├── /about
+├── /domains
+│   ├── /fse
+│   ├── /aia
+│   ├── /cse
+│   ├── /dia
+│   └── /cde
+│
+├── /apply
+│   ├── /fse
+│   ├── /aia
+│   ├── /cse
+│   ├── /dia
+│   └── /cde
+│
+├── /batches
+├── /eligibility
+├── /benefits
+├── /selection-process
+├── /fees
+├── /faq
+├── /contact
+├── /policies
+├── /login
+├── /register
+├── /forgot-password
+├── /track
+│
+└── /dashboard
+    ├── /application
+    ├── /progress
+    ├── /domain
+    ├── /batch
+    ├── /assessments
+    ├── /results
+    ├── /interview
+    ├── /documents
+    ├── /selection
+    ├── /payments
+    ├── /offer-letter
+    ├── /onboarding
+    ├── /notifications
+    ├── /support
+    ├── /profile
+    ├── /settings
+    └── /security
+```
+
+# 23. Connected Website Architecture
+
+```text
+                CODEXA AGENCY
+             codxa-agency.online
+                      │
+                      ▼
+              INTERNSHIP APPLY
+          apply.codxa-agency.online
+                      │
+                      ▼
+          CENTRAL DATABASE & API
+               │             │
+               ▼             ▼
+         ADMIN PORTAL     INTERN PORTAL
+          Admissions        Training
+          Selections        Attendance
+          Payments          Assignments
+          Approvals         Projects
+          Onboarding        Certificates
+```
+
+Admin dashboard apply and intern portals renditini control chestundi.
+
+---
+
+# FINAL WEBSITE SCOPE
+
+| Category | Total |
+|---|---:|
+| Internship Domains | 5 |
+| Individual Domain Pages | 5 |
+| Separate Application Forms | 5 |
+| Application Form Steps | 7 |
+| Domain-Specific Question Banks | 5 |
+| Selection Stages | 8 |
+| Applicant Dashboard Modules | 18 |
+| Admin Control Modules | 22 |
+| Shared Database | 1 |
+| Centralized Authentication | 1 |
+| Separate Admin Dashboards | 0 |
+
+**Final rules:**
+
+- Ye domain ki aa domain separate application.
+- Prati domain ki independent open/close controls.
+- Complete administration central admin website nunchi.
+- Existing applications and 39 enrolled intern accounts preserve cheyali.
+- Selected students automatic ga intern portal ki transfer avvali.
+- Existing `codeaxisapply.xyz` website ni successful migration tharvatha redirect cheyali.
+
+Idi complete proposed development specification. Form requirements, assessment rules, fees, seat limits and leadership permissions admin-configurable ga untayi. Actual website implementation inka start cheyaledhu.
