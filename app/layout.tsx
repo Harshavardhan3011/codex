@@ -1,4 +1,18 @@
-import type { Metadata } from 'next';
-import './globals.css';
-export const metadata: Metadata = {title:'CodeXa Internship | Learn. Build. Deploy. Grow.',description:'Explore five remote internship domains at CodeXa Agency.',icons:{icon:'/brand/codexa-logo.webp'}};
-export default function RootLayout({children}:{children:React.ReactNode}) {return <html lang="en"><body>{children}</body></html>}
+import type { Metadata } from "next";
+import type { CSSProperties, ReactNode } from "react";
+import { site } from "../config/site.config";
+import { palette } from "../config/theme.config";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  title: site.name,
+  description: "Explore five remote internship domains at CodeXa Agency.",
+};
+
+export default function RootLayout({ children }: { children: ReactNode }) {
+  return (
+    <html lang="en" style={palette as CSSProperties}>
+      <body>{children}</body>
+    </html>
+  );
+}

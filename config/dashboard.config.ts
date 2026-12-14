@@ -1,0 +1,21 @@
+export const modules = [
+  ["", "Overview"],
+  ["application", "My application"],
+  ["progress", "Application progress"],
+  ["domain", "Internship domain"],
+  ["batch", "Batch details"],
+  ["assessments", "Assessments"],
+  ["results", "Assessment results"],
+  ["interview", "Interview"],
+  ["documents", "Documents"],
+  ["selection", "Selection status"],
+  ["payments", "Payments"],
+  ["offer-letter", "Offer letter"],
+  ["onboarding", "Onboarding"],
+  ["notifications", "Notifications"],
+  ["support", "Help & support"],
+  ["profile", "Profile"],
+  ["settings", "Settings"],
+  ["security", "Security"],
+] as const;
+export type DashboardSection = (typeof modules)[number][0];
