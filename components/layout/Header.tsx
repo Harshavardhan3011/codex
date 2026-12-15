@@ -10,8 +10,8 @@ export function Header() {
       <div className="nav wrap">
         <Brand />
         <MobileNavigation open={open} onToggle={() => setOpen(!open)} />
-        <Link href="/login" className="nav-login">
-          Sign in
+        <Link href="/apply" className="button header-apply">
+          Start application
         </Link>
       </div>
     </header>

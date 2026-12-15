@@ -2,6 +2,7 @@ import { site } from "../../config/site.config";
 import { formatFee, totalFee } from "../../config/fees.config";
 import { admissionAction, getAdmissions } from "../../services/admissions";
 import { catalog } from "../../services/catalog";
+import type { LiveBatch } from "../../types/admissions";
 import type { Domain } from "../../types/application";
 import { Breadcrumb } from "../layout/Breadcrumb";
 import { PageContainer } from "../layout/PageContainer";
@@ -82,7 +83,7 @@ export function DomainAdmissions({ domain }: { domain: Domain }) {
     </aside>
   );
 }
-export function DomainPage({ domain }: { domain: Domain }) {
+export function DomainPage({ domain, preview = true, batches = [] }: { domain: Domain; preview?: boolean; batches?: LiveBatch[] }) {
   return (
     <PageContainer>
       <Breadcrumb href="/domains" label="All domains" />
@@ -92,7 +93,9 @@ export function DomainPage({ domain }: { domain: Domain }) {
           <Curriculum domain={domain} />
           <LearningExperience />
         </div>
-        <DomainAdmissions domain={domain} />
+        {preview ? <DomainAdmissions domain={domain} /> : <aside className="panel sticky"><h2>Live admissions</h2>
+          {batches.length ? <><ul>{batches.map(batch => <li key={batch.id}>{batch.name} · {formatFee(batch.feeMinor / 100)} · {batch.seatsRemaining} seats available · Closes {batch.closesAt.slice(0, 10)}</li>)}</ul><Button href={"/apply/" + domain.code}>Apply now</Button></> : <p>No open batches are currently available.</p>}
+        </aside>}
       </div>
     </PageContainer>
   );

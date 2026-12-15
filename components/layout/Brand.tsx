@@ -7,8 +7,8 @@ export function Logo({ decorative = false }: { decorative?: boolean }) {
     <Image
       src={site.logo}
       alt={decorative ? "" : "CodeXa Agency"}
-      width={380}
-      height={282}
+      width={1536}
+      height={1024}
       unoptimized
     />
   );

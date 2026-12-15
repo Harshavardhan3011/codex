@@ -3,5 +3,5 @@ export const site = {
   supportEmail: "internship@codxa-agency.online",
   durationMonths: 2,
   mode: "Remote",
-  logo: "/brand/codexa-logo.webp",
+  logo: "/brand/codexa-logo.png",
 } as const;

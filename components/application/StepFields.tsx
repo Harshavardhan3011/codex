@@ -13,10 +13,11 @@ export function StepFields({
   domain,
   values,
   setValue,
-}: StepProps & { step: number }) {
+  batches,
+}: StepProps & { step: number; batches?: { id: string; name: string }[] }) {
   return (
     <div className={step === 3 ? "form-grid single" : "form-grid"}>
-      {fieldsForStep(step, domain).map((field) => (
+      {fieldsForStep(step, domain, batches).map((field) => (
         <InputField
           key={field.name}
           field={field}

@@ -1,0 +1,225 @@
+body {
+  font-family: "Manrope Variable", "Segoe UI", sans-serif;
+}
+h1, h2, h3, .stats strong, .dash-stats strong {
+  font-family: "Space Grotesk Variable", "Segoe UI", sans-serif;
+}
+h1, h2 {
+  text-wrap: balance;
+}
+.hero .hero-headline {
+  font-size: clamp(3.1rem, 6.55vw, 6.3rem);
+  font-weight: 700;
+  letter-spacing: -.075em;
+  line-height: .98;
+  margin: 0 0 21px;
+  text-wrap: initial;
+}
+.hero-headline .hero-line {
+  display: block;
+  overflow: clip;
+  padding: .06em .05em .12em 0;
+  color: var(--ink);
+}
+.hero-headline .hero-line:first-child {
+  margin-bottom: -.07em;
+}
+.hero .hero-headline .hero-line > span {
+  display: inline-block;
+  color: inherit;
+  animation: headline-reveal 970ms cubic-bezier(.2,.82,.25,1) backwards;
+}
+.hero .hero-headline .hero-line-accent > span {
+  color: var(--accent);
+  background: linear-gradient(110deg, var(--primary) 12%, var(--accent) 44%, var(--ink) 52%, var(--accent) 60%, var(--primary) 82%);
+  background-size: 250% 100%;
+  background-position: 100% 0;
+  background-clip: text;
+  color: transparent;
+  animation:
+    headline-reveal 970ms 120ms cubic-bezier(.2,.82,.25,1) backwards,
+    headline-light 1800ms 470ms ease-out both;
+}
+.hero-copy .hero-kicker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  margin-bottom: 19px;
+  color: var(--muted);
+  font-size: .74rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.hero-kicker span {
+  width: 28px;
+  height: 2px;
+  background: var(--accent);
+  animation: line-draw 760ms 170ms ease-out backwards;
+}
+.hero-copy .hero-description {
+  max-width: 41ch;
+  font-size: clamp(.96rem, 1.45vw, 1.15rem);
+  line-height: 1.72;
+}
+.section-title h1, .section-head h2 {
+  letter-spacing: -.06em;
+  line-height: 1.05;
+}
+.section-title::before, .section-head::before {
+  content: "";
+  display: block;
+  width: 28px;
+  height: 2px;
+  background: var(--primary);
+  box-shadow: 0 0 12px color-mix(in srgb, var(--accent) 55%, transparent);
+  margin-bottom: 14px;
+}
+.section-head {
+  position: relative;
+  padding-top: 15px;
+}
+.section-head::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  margin-bottom: 0;
+}
+.section-head p, .section-title p {
+  max-width: 58ch;
+  line-height: 1.65;
+}
+.stats > div {
+  position: relative;
+}
+.stats > div::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--primary), transparent);
+  transform: scaleX(0);
+  transition: transform .45s cubic-bezier(.2,.8,.2,1);
+}
+.stats > div:hover::after {
+  transform: scaleX(1);
+}
+.stat-strip .stats strong {
+  color: var(--ink);
+  font-size: clamp(1.55rem, 3vw, 2.55rem);
+  font-weight: 700;
+}
+.domain-card {
+  position: relative;
+  background: radial-gradient(ellipse at 12% 4%, color-mix(in srgb, var(--deep) 22%, transparent), transparent 65%), var(--surface);
+  transition: transform .3s, border-color .3s, box-shadow .3s;
+}
+.domain-card .card-top > span {
+  border: 1px solid var(--deep);
+  border-radius: 4px;
+  padding: 4px 8px;
+  color: var(--accent);
+}
+.domain-card:hover .card-bottom a svg,
+.domain-card:focus-within .card-bottom a svg,
+.button:hover:not(:disabled) svg,
+.button:focus-visible svg {
+  transform: translate(3px, -3px);
+}
+.button svg, .card-bottom a svg {
+  transition: transform .28s cubic-bezier(.2,.8,.25,1);
+}
+.button:active:not(:disabled) {
+  transform: scale(.98);
+}
+.nav nav a, .sidebar nav a {
+  position: relative;
+}
+.nav nav a::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -5px;
+  height: 2px;
+  background: var(--primary);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .28s cubic-bezier(.2,.8,.25,1);
+}
+.nav nav a:hover::after,
+.nav nav a:focus-visible::after {
+  transform: scaleX(1);
+}
+.sidebar nav a {
+  transition: color .2s, background .2s, padding-inline-start .2s;
+}
+.sidebar nav a:hover, .sidebar nav a:focus-visible {
+  padding-inline-start: 15px;
+}
+.cta {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.cta::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -100%;
+  background: conic-gradient(from 55deg, transparent 42%, var(--primary) 56%, transparent 71%);
+  opacity: 0;
+  transition: opacity .4s;
+}
+.cta:hover::before, .cta:focus-within::before {
+  opacity: .14;
+  animation: ambient-rotate 5s linear 1;
+}
+.application-step {
+  animation: form-step-enter .42s cubic-bezier(.2,.78,.22,1) backwards;
+}
+.progress-bar i {
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  transition: width .55s cubic-bezier(.2,.75,.2,1);
+}
+.field :is(input, select, textarea) {
+  transition: border-color .2s, box-shadow .2s;
+}
+.field :is(input, select, textarea):focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 17%, transparent);
+}
+.step-list button {
+  transition: background-color .24s, color .24s;
+}
+.step-list button.current > span {
+  animation: form-step-enter .45s ease-out;
+}
+.timeline > .done span, .timeline > .active span {
+  animation: form-step-enter .5s ease-out both;
+}
+.timeline > :nth-child(2) span { animation-delay: 90ms; }
+.timeline > :nth-child(3) span { animation-delay: 180ms; }
+@keyframes headline-reveal {
+  from { opacity: .35; transform: translateY(105%) skewY(5deg); }
+  to { opacity: 1; transform: translateY(0) skewY(0); }
+}
+@keyframes headline-light {
+  from { background-position: 100% 0; }
+  to { background-position: 0 0; }
+}
+@keyframes line-draw {
+  from { transform: scaleX(0); transform-origin: left; }
+  to { transform: scaleX(1); transform-origin: left; }
+}
+@keyframes form-step-enter {
+  from { opacity: .55; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 760px) {
+  .hero .hero-headline { font-size: clamp(2.9rem, 12vw, 4.6rem); }
+  .nav nav.open { animation: form-step-enter .27s ease-out; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .button:hover svg, .card-bottom a:hover svg { transform: none; }
+  .sidebar nav a:hover, .sidebar nav a:focus-visible { padding-inline-start: 10px; }
+}

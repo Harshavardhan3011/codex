@@ -17,7 +17,10 @@ export function validateResume(
   );
 }
 
-export function fieldsForStep(step: number, domain: Domain): Field[] {
+export function fieldsForStep(step: number, domain: Domain, batches?: { id: string; name: string }[]): Field[] {
+  if (step === 4 && batches) return fields[step].map(field => field.name === "Preferred batch" ? {
+    ...field, choices: batches.map(batch => batch.id), choiceLabels: Object.fromEntries(batches.map(batch => [batch.id, batch.name])),
+  } : field);
   if (step === 3)
     return domain.questions.map((name) => ({ name, type: "textarea" }));
   return fields[step] ?? [];
@@ -35,8 +38,9 @@ export function validateStep(
   step: number,
   domain: Domain,
   values: Record<string, string>,
+  batches?: { id: string; name: string }[],
 ): string | null {
-  for (const field of fieldsForStep(step, domain)) {
+  for (const field of fieldsForStep(step, domain, batches)) {
     const value = values[field.name]?.trim() ?? "";
     if (!value && !field.optional)
       return "Enter " + field.name.toLowerCase() + ".";
@@ -78,9 +82,10 @@ export function validateStep(
 export function validateSubmission(
   domain: Domain,
   values: Record<string, string>,
+  batches?: { id: string; name: string }[],
 ) {
   for (let step = 0; step < steps.length - 1; step++) {
-    const message = validateStep(step, domain, values);
+    const message = validateStep(step, domain, values, batches);
     if (message) return { step, message };
   }
   return null;

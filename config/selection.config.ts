@@ -1,5 +1,5 @@
 export const stages = [
-  "Registration",
+  "Choose a track",
   "Application",
   "Eligibility screening",
   "Profile review",

@@ -15,12 +15,12 @@ export function Auth({ mode }: { mode: AuthMode }) {
       <div className="panel auth">
         <h1>
           {reset
-            ? "Recover access"
+            ? "Get back into your account"
             : registration
               ? "Create your account"
               : "Sign in"}
         </h1>
-        <p>Account access is not yet available.</p>
+        <p>Sign-in and registration are unavailable in this preview.</p>
         <form
           onSubmit={(e) => {
             e.preventDefault();

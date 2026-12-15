@@ -1,0 +1,141 @@
+.hero {
+  position: relative;
+  background:
+    radial-gradient(ellipse at 78% 45%, color-mix(in srgb, var(--deep) 60%, transparent), transparent 65%),
+    var(--bg);
+}
+.hero .hero-grid {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: clamp(20px, 3vw, 52px);
+  padding-block: clamp(38px, 5vw, 76px);
+}
+.hero-copy h1 {
+  margin-top: 0;
+}
+.hero-copy > :not(h1) {
+  animation: hero-enter 820ms cubic-bezier(.18,.76,.26,1) backwards;
+}
+.hero-copy > .hero-description { animation-delay: 200ms; }
+.hero-copy > .actions { animation-delay: 285ms; }
+.hero-art.orbit-stage {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 0;
+  aspect-ratio: 1.17;
+  border: 1px solid color-mix(in srgb, var(--primary) 32%, transparent);
+  border-radius: 28px;
+  background: radial-gradient(ellipse at center, color-mix(in srgb, var(--deep) 45%, transparent), var(--bg) 80%);
+  isolation: isolate;
+  animation: stage-enter 1100ms 70ms cubic-bezier(.16,1,.3,1) backwards;
+}
+.orbit-ambient,
+.orbit-grid,
+.orbit-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.orbit-ambient {
+  inset: -15%;
+  width: 130%;
+  height: 130%;
+  background: conic-gradient(from 40deg, transparent 10%, var(--deep) 25%, transparent 42%, var(--primary) 74%, transparent 94%);
+  mask-image: radial-gradient(ellipse, transparent 12%, var(--bg) 40%, transparent 68%);
+  opacity: .45;
+  animation: ambient-rotate 13s linear infinite;
+}
+.orbit-grid {
+  background:
+    linear-gradient(var(--secondary) 1px, transparent 1px),
+    linear-gradient(90deg, var(--secondary) 1px, transparent 1px);
+  background-size: 26px 26px;
+  mask-image: radial-gradient(ellipse, var(--bg) 18%, transparent 76%);
+}
+.orbit-anchor {
+  position: relative;
+  z-index: 1;
+  width: min(90%, 600px);
+  perspective: 720px;
+  animation: logo-hover 4.8s ease-in-out infinite;
+  pointer-events: none;
+}
+.orbit-plate {
+  transform: rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
+}
+.orbit-plate img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 10px 21px color-mix(in srgb, var(--primary) 36%, transparent));
+}
+.orbit-foreground { z-index: 2; }
+.orbit-stage[data-paused="true"] :is(.orbit-anchor, .orbit-ambient) {
+  animation-play-state: paused;
+}
+.motion-toggle {
+  position: absolute;
+  z-index: 3;
+  bottom: 14px;
+  right: 14px;
+  padding: 7px 12px;
+  border: 1px solid var(--deep);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 11px;
+}
+.motion-toggle:hover {
+  border-color: var(--primary);
+  color: var(--ink);
+}
+.home-sections { overflow-x: clip; }
+.home-sections .stage-grid > div {
+  transition: border-color 220ms, transform 220ms;
+}
+.home-sections .stage-grid > div:hover {
+  border-color: var(--primary);
+  transform: translateY(-4px);
+}
+.domain-card:focus-within,
+.domain-card:hover {
+  border-color: var(--primary);
+  box-shadow: 0 12px 34px color-mix(in srgb, var(--deep) 45%, transparent);
+}
+.timeline .active > span {
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 25%, transparent);
+  animation: hero-enter 480ms ease-out;
+}
+@keyframes hero-enter {
+  from { opacity: .24; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes stage-enter {
+  from { opacity: .2; transform: translateY(25px) scale(.94); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes ambient-rotate {
+  to { transform: rotate(360deg); }
+}
+@keyframes logo-hover {
+  0%, 100% { transform: translateY(5px) scale(.98); }
+  50% { transform: translateY(-14px) scale(1.05); }
+}
+@media (max-width: 1000px) {
+  .hero .hero-grid { padding-block: 48px; }
+  .hero h1 { font-size: clamp(3.35rem, 8.3vw, 6rem); }
+}
+@media (max-width: 760px) {
+  .hero .hero-grid { grid-template-columns: minmax(0, 1fr); padding-block: 32px; }
+  .hero-art.orbit-stage { aspect-ratio: 1.25; border-radius: 20px; }
+  .orbit-anchor { width: 96%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .motion-toggle { display: none; }
+  .orbit-plate { transform: none; }
+  .home-sections .stage-grid > div:hover,
+  .domain-card:hover,
+  .button:hover:not(:disabled) { transform: none; }
+}

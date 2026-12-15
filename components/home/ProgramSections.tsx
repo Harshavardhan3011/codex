@@ -30,17 +30,19 @@ export function AdmissionAnnouncement() {
   return getAdmissions().previewEnabled ? (
     <div className="wrap">
       <p className="notice admission-notice">
-        Live admissions are unavailable. You can explore the application with
-        fictional details.
+        Live admissions haven’t opened. You can try the demo with fictional details.
       </p>
     </div>
   ) : null;
 }
 export function InternshipDomains() {
   return (
-    <PageContainer>
+    <PageContainer id="internship-domains">
       <div className="section-head">
-        <h2>Internship domains</h2>
+        <div>
+          <h2>Find your next challenge.</h2>
+          <p>Five tracks. Explore the tools and skills you’ll practice in each.</p>
+        </div>
       </div>
       <DomainCards />
     </PageContainer>
@@ -50,9 +52,12 @@ export function SelectionProcess() {
   return (
     <PageContainer>
       <div className="section-head">
-        <h2>Selection process</h2>
+        <div>
+          <h2>Know what comes next.</h2>
+          <p>See each stage, from choosing a track to onboarding.</p>
+        </div>
         <Button secondary href="/selection-process">
-          View requirements
+          View the selection process
         </Button>
       </div>
       <div className="stage-grid">
@@ -70,9 +75,9 @@ export function ApplicationCallToAction() {
   return (
     <PageContainer>
       <div className="cta">
-        <h2>Try the application</h2>
-        <p>Choose an internship domain to open its demo form.</p>
-        <Button href="/apply">Choose a domain</Button>
+        <h2>Take the application for a test drive.</h2>
+        <p>Choose a track and walk through the seven-step demo.</p>
+        <Button href="/apply">Start a demo application</Button>
       </div>
     </PageContainer>
   );

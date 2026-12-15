@@ -1,37 +1,30 @@
+import { site } from "../../config/site.config";
+import { OrbitScene } from "./OrbitScene";
 import { Logo } from "../layout/Brand";
 import { Button } from "../ui/primitives";
 
-export function Introduction() {
-  return (
-    <p>
-      Explore CodeXa Agency’s remote internship program, including the
-      curriculum, selection process, and application requirements.
-    </p>
-  );
-}
 export function Hero() {
   return (
     <section className="hero">
       <div className="wrap hero-grid">
         <div className="hero-copy">
-          <h1>
-            CodeXa
-            <br />
-            <span>Internships</span>
+          <p className="eyebrow hero-kicker"><span /> CodeXa Internships</p>
+          <h1 className="hero-headline">
+            <span className="hero-line"><span>Build what</span></span>{" "}
+            <span className="hero-line hero-line-accent"><span>comes next.</span></span>
           </h1>
-          <Introduction />
+          <p className="hero-description">
+            Explore five tech tracks in a {site.durationMonths}-month remote program.
+            Compare the skills you’ll practice and find the track that fits.
+          </p>
           <div className="actions">
-            <Button href="/domains">Explore domains</Button>
+            <Button href="#internship-domains">Explore the tracks</Button>
             <Button secondary href="/selection-process">
-              Selection process
+              See how selection works
             </Button>
           </div>
         </div>
-        <div className="hero-art" aria-hidden="true">
-          <div className="core">
-            <Logo decorative />
-          </div>
-        </div>
+        <OrbitScene><Logo decorative /></OrbitScene>
       </div>
     </section>
   );

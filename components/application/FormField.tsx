@@ -1,52 +1,48 @@
+import { useId } from "react";
 import type { Field } from "../../types/application";
-export function InputField({
-  field,
-  value,
-  onChange,
-}: {
+
+export function InputField({ field, value, onChange }: {
   field: Field;
   value: string;
-  onChange: (v: string) => void;
+  onChange: (value: string) => void;
 }) {
-  const id = field.name.replace(/[^a-z0-9]/gi, "-");
+  const id = useId();
+  const label = <>{field.name}{field.optional ? <small> · Optional</small> : <b aria-hidden="true"> *</b>}</>;
+
+  if (field.choices) {
+    return (
+      <fieldset className="field choice-field">
+        <legend>{label}</legend>
+        <div className="choice-options">
+          {field.choices.map(choice => (
+            <label className="choice-button" key={choice}>
+              <input
+                type="radio"
+                name={id}
+                value={choice}
+                required={!field.optional}
+                checked={value === choice}
+                onChange={() => onChange(choice)}
+              />
+              <span>{field.choiceLabels?.[choice] ?? choice}</span>
+            </label>
+          ))}
+        </div>
+      </fieldset>
+    );
+  }
+
   return (
     <label className="field" htmlFor={id}>
-      <span>
-        {field.name}
-        {field.optional ? <small> · Optional</small> : <b> *</b>}
-      </span>
-      {field.choices ? (
-        <select
-          id={id}
-          required={!field.optional}
-          value={value}
-          onChange={(e) => onChange(e.target.value)}
-        >
-          <option value="">Select an option</option>
-          {field.choices.map((x) => (
-            <option key={x}>{x}</option>
-          ))}
-        </select>
-      ) : field.type === "textarea" ? (
-        <textarea
-          id={id}
-          required={!field.optional}
-          value={value}
-          onChange={(e) => onChange(e.target.value)}
-          placeholder="Enter your response"
-        />
+      <span>{label}</span>
+      {field.type === "textarea" ? (
+        <textarea id={id} required={!field.optional} value={value}
+          onChange={event => onChange(event.target.value)} placeholder="Enter your response" />
       ) : (
         <input
-          id={id}
-          required={!field.optional}
-          type={field.type || "text"}
-          step={
-            field.type === "number" && field.name === "Daily available hours"
-              ? "any"
-              : undefined
-          }
-          value={value}
-          onChange={(e) => onChange(e.target.value)}
+          id={id} required={!field.optional} type={field.type || "text"}
+          step={field.type === "number" && field.name === "Daily available hours" ? "any" : undefined}
+          value={value} onChange={event => onChange(event.target.value)}
           placeholder={"Enter " + field.name.toLowerCase()}
         />
       )}

@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { modules, type DashboardSection } from "../../config/dashboard.config";
 import { Badge, Button, Title } from "../ui/primitives";
 import { Brand } from "./Brand";
+import { MotionMain } from "./MotionMain";
 import { Breadcrumb } from "./Breadcrumb";
 
 export function DashboardSidebar({ section }: { section: DashboardSection }) {
@@ -67,7 +68,7 @@ export function DashboardLayout({
   return (
     <div className="dashboard">
       <DashboardSidebar section={section} />
-      <main className="dash-main">
+      <MotionMain className="dash-main">
         <DashboardHeader title={title} overview={!section} />
         <div className="dash-heading">
           <Title
@@ -76,13 +77,13 @@ export function DashboardLayout({
                 ? title
                 : applicant
                   ? "Welcome, " + applicant
-                  : "Applicant overview"
+                  : "Your application hub"
             }
           />
           {action && <Button href={action.href}>{action.label}</Button>}
         </div>
-        {children}
-      </main>
+        <div className="dashboard-content">{children}</div>
+      </MotionMain>
     </div>
   );
 }

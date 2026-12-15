@@ -23,14 +23,14 @@ export function ApplicationDetails({
   );
 }
 
-export function ApplicationReview({ domain, values }: StepProps) {
+export function ApplicationReview({ domain, values, demo = true }: StepProps & { demo?: boolean }) {
   return (
     <>
       <ApplicationDetails domain={domain.name} values={values} />
-      <label className="check">
+      {demo && <label className="check">
         <input type="checkbox" required /> I understand that this demo saves my
         application in this browser only.
-      </label>
+      </label>}
     </>
   );
 }

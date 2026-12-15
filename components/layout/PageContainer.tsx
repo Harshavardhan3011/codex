@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
 
-export function PageContainer({ children }: { children: ReactNode }) {
-  return <section className="wrap section">{children}</section>;
+export function PageContainer({ children, id }: { children: ReactNode; id?: string }) {
+  return <section className="wrap section" id={id}>{children}</section>;
 }

@@ -1,7 +1,7 @@
-import { findDomain } from "../config/domains.config";
+import { domains, findDomain } from "../config/domains.config";
 import { steps } from "../config/application.config";
 import { readJSON, type StoragePort } from "../lib/storage";
-import type { ApplicationDraft } from "../types/application";
+import type { Application, ApplicationDraft } from "../types/application";
 
 const legacyKey = "codexa-preview-draft-v1";
 const activeKey = "codexa-preview-active-domain";
@@ -21,6 +21,8 @@ function isDraft(value: unknown): value is ApplicationDraft {
     Number.isInteger(record.step) &&
     record.step >= 0 &&
     record.step < steps.length &&
+    (record.furthestStep === undefined ||
+      (Number.isInteger(record.furthestStep) && record.furthestStep >= record.step && record.furthestStep < steps.length)) &&
     typeof record.id === "string" &&
     typeof record.submitted === "boolean" &&
     !!record.values &&
@@ -30,8 +32,15 @@ function isDraft(value: unknown): value is ApplicationDraft {
   );
 }
 
+export function createApplicationId(domain: string) {
+  const bytes = crypto.getRandomValues(new Uint8Array(6));
+  const suffix = Array.from(bytes, (byte) => byte.toString(16).padStart(2, "0")).join("").toUpperCase();
+  return ["CXA", domain.toUpperCase(), suffix].join("-");
+}
+
 export interface ApplicationRepository {
   read(domain: string): ApplicationDraft | null;
+  findSubmitted(id: string): Application | null;
   active(): ApplicationDraft | null;
   save(draft: ApplicationDraft): boolean;
 }
@@ -49,6 +58,17 @@ export function applications(storage: StoragePort): ApplicationRepository {
   }
   return {
     read,
+    findSubmitted(id) {
+      const target = id.trim().toUpperCase();
+      if (!target) return null;
+      for (const domain of domains) {
+        const record = read(domain.code);
+        if (record?.submitted === true && record.id.toUpperCase() === target) {
+          return { ...record, submitted: true };
+        }
+      }
+      return null;
+    },
     active() {
       const active = readJSON(storage, activeKey);
       return (typeof active === "string" ? read(active) : null) ?? legacy();

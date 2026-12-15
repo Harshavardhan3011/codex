@@ -4,7 +4,7 @@ import { catalog } from "../../services/catalog";
 import type { Domain } from "../../types/application";
 import { Arrow } from "../ui/icons";
 
-export function DomainCard({ domain }: { domain: Domain }) {
+export function DomainCard({ domain, intent = "explore" }: { domain: Domain; intent?: "explore" | "apply" }) {
   return (
     <article className="domain-card">
       <div className="card-top">
@@ -18,10 +18,10 @@ export function DomainCard({ domain }: { domain: Domain }) {
           {site.durationMonths} months · {site.mode}
         </span>
         <Link
-          href={"/domains/" + domain.code}
-          aria-label={"Explore " + domain.name}
+          href={(intent === "apply" ? "/apply/" : "/domains/") + domain.code}
+          aria-label={(intent === "apply" ? "Apply for " : "Explore ") + domain.name}
         >
-          Explore <Arrow />
+          {intent === "apply" ? "Use this track" : "View track"} <Arrow />
         </Link>
       </div>
     </article>
@@ -36,11 +36,11 @@ export function Technologies({ topics }: { topics: string[] }) {
     </div>
   );
 }
-export function DomainCards() {
+export function DomainCards({ intent = "explore", items = catalog.listDomains() }: { intent?: "explore" | "apply"; items?: Domain[] }) {
   return (
     <div className="domain-grid">
-      {catalog.listDomains().map((domain) => (
-        <DomainCard key={domain.code} domain={domain} />
+      {items.map((domain) => (
+        <DomainCard key={domain.code} domain={domain} intent={intent} />
       ))}
     </div>
   );

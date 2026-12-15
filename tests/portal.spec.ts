@@ -2,10 +2,9 @@ import { expect, test } from "@playwright/test";
 import { domains } from "../config/domains.config";
 import { fieldsForStep } from "../schemas/application";
 import { info } from "../config/information.config";
-import { modules } from "../config/dashboard.config";
 import { authRoutes } from "../config/navigation.config";
 
-test("public pages, five domain routes, five application routes, and dashboard navigation", async ({
+test("public pages, five domain routes, five application routes, and public tracking navigation", async ({
   page,
   request,
 }) => {
@@ -35,15 +34,15 @@ test("public pages, five domain routes, five application routes, and dashboard n
       page.getByRole("heading", { name: /Step 1 of 7/ }),
     ).toBeVisible();
   }
-  await page.goto("/dashboard");
-  const sidebar = page.getByRole("navigation", { name: "Applicant workspace" });
-  for (const [slug, label] of modules) {
-    await sidebar.getByRole("link", { name: label, exact: true }).click();
-    await expect(page).toHaveURL(slug ? "/dashboard/" + slug : "/dashboard");
-    await expect(
-      sidebar.getByRole("link", { name: label, exact: true }),
-    ).toHaveAttribute("aria-current", "page");
+  await page.goto("/");
+  await expect(page.getByRole("link", { name: "Sign in", exact: true })).toHaveCount(0);
+  for (const oldRoute of ["/dashboard", "/dashboard/application", ...authRoutes.map(mode => "/" + mode)]) {
+    await page.goto(oldRoute);
+    await expect(page).toHaveURL("/track");
   }
+  await page.goto("/apply");
+  await page.getByRole("link", { name: "Apply for " + domains[0].name }).click();
+  await expect(page).toHaveURL("/apply/" + domains[0].code);
   for (const route of [
     "/domains/missing",
     "/apply/missing",
@@ -63,6 +62,7 @@ test("seven application steps, validation, domain-specific questions, and isolat
   const [domain, other] = domains;
   const continueButton = page.getByRole("button", { name: "Save & continue" });
   await page.goto("/apply/" + domain.code);
+  await expect(page.getByRole("complementary", { name: "Application summary" })).toHaveCount(0);
 
   for (let step = 0; step < 5; step++) {
     await expect(
@@ -74,7 +74,8 @@ test("seven application steps, validation, domain-specific questions, and isolat
       const input = page.getByLabel(field.name, { exact: false }).first();
       if (field.optional) continue;
       if (field.choices) {
-        await input.selectOption(field.choices[0]);
+        await page.getByRole("group", { name: field.name, exact: true })
+          .getByRole("radio", { name: field.choices[0], exact: true }).check();
         continue;
       }
       const example =
@@ -94,12 +95,15 @@ test("seven application steps, validation, domain-specific questions, and isolat
       await continueButton.click();
       await expect(page.locator("form").getByRole("alert")).toContainText("phone number");
       await page.getByLabel(/Mobile number/).fill("+91 12345 67890");
+      await page.getByRole("button", { name: "Stay on this step" }).click();
+      await expect(page.getByText("Continuing automatically…")).toHaveCount(0);
+      await page.getByLabel(/Mobile number/).fill("+91 12345 67891");
     }
     if (step === 3)
       await expect(page.locator("textarea")).toHaveCount(
         domain.questions.length,
       );
-    await continueButton.click();
+    await expect(page.getByRole("heading", { name: new RegExp("Step " + (step + 2) + " of 7") })).toBeVisible();
   }
   await expect(
     page.getByRole("heading", { name: /Step 6 of 7/ }),
@@ -107,7 +111,6 @@ test("seven application steps, validation, domain-specific questions, and isolat
   await continueButton.click();
   await expect(page.locator("form").getByRole("alert")).toContainText("resume");
   await page.getByRole("button", { name: "Use demo document" }).click();
-  await continueButton.click();
   await expect(
     page.getByRole("heading", { name: /Step 7 of 7/ }),
   ).toBeVisible();
@@ -118,9 +121,22 @@ test("seven application steps, validation, domain-specific questions, and isolat
     page.getByRole("heading", { name: /Step 7 of 7/ }),
   ).toBeVisible();
   await page.getByRole("checkbox").check();
+  await expect(page.getByText("Continuing automatically…")).toHaveCount(0);
   await page.getByRole("button", { name: "Submit demo application" }).click();
-  await expect(page).toHaveURL("/dashboard");
-  await expect(page.getByText("Demo submission saved")).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Demo application saved" })).toBeVisible();
+  const id = await page.locator(".receipt-reference code").innerText();
+  expect(id).toMatch(/^CXA-FSE-[A-F0-9]{12}$/);
+  await page.locator(".application-receipt").getByRole("link", { name: "Track application" }).click();
+  await expect(page).toHaveURL("/track");
+  const lookup = page.getByRole("textbox", { name: "Application ID" });
+  await lookup.fill("CXA-FSE-UNKNOWN");
+  await page.getByRole("button", { name: "Check status" }).click();
+  await expect(page.getByRole("heading", { name: "Application not found" })).toBeVisible();
+  await lookup.fill(" " + id.toLowerCase() + " ");
+  await page.getByRole("button", { name: "Check status" }).click();
+  await expect(page.getByText("Demo application submitted")).toBeVisible();
+  await expect(page.getByText(id, { exact: true })).toBeVisible();
+  await expect(page.getByText("Fictional sample", { exact: true })).toHaveCount(0);
   await page.goto("/apply/" + domain.code);
   await expect(
     page.getByRole("heading", { name: "Demo application saved" }),
@@ -146,7 +162,7 @@ for (const width of [390, 820, 1440]) {
       await page.setViewportSize({ width, height: 900 });
       await page.goto("/");
       await expect(
-        page.getByRole("heading", { name: /CodeXa Internships/ }),
+        page.getByRole("heading", { name: /Build what comes next/ }),
       ).toBeVisible();
       const logo = page.getByRole("img", { name: "CodeXa Agency" }).first();
       await expect(logo).toBeVisible();
@@ -154,7 +170,7 @@ for (const width of [390, 820, 1440]) {
         .poll(() =>
           logo.evaluate((element: HTMLImageElement) => element.naturalWidth),
         )
-        .toBe(380);
+        .toBe(1536);
       if (width === 390) {
         const menu = page.getByRole("button", { name: "Menu" });
         await expect(

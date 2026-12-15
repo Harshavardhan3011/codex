@@ -67,14 +67,14 @@ export const info: Record<
     items: stages.map((s, i) => [
       `${String(i + 1).padStart(2, "0")} · ${s}`,
       [
-        "Create an account and verify email.",
-        "Submit the domain-specific seven-step application.",
+        "Choose the internship track that fits your interests.",
+        "Complete the seven-step application and save the ID shown on your receipt.",
         "Eligibility checks.",
         "Resume and technical profile review.",
         "Complete the domain-specific test.",
         "Interview and final evaluation.",
         "Selection followed by payment verification.",
-        "Offer letter acceptance and intern activation.",
+        "Accept your offer. The admin will provide account credentials when your access is ready.",
       ][i],
     ]),
   },
@@ -116,7 +116,7 @@ export const info: Record<
       ],
       ["Can beginners apply?", "Yes, subject to domain-specific eligibility."],
       ["When is payment required?", "Only after selection."],
-      ["How do I track my application?", "Use the applicant dashboard."],
+      ["How do I track my application?", "Open Track application and enter the ID shown after you submit. Preview IDs work in the browser where you applied."],
     ],
   },
   contact: {

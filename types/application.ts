@@ -8,10 +8,12 @@ export interface Field {
   type?: string;
   optional?: boolean;
   choices?: string[];
+  choiceLabels?: Record<string, string>;
 }
 export interface ApplicationDraft {
   domain: string;
   step: number;
+  furthestStep?: number;
   values: Record<string, string>;
   submitted: boolean;
   id: string;

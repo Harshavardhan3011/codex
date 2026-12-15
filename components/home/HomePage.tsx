@@ -7,15 +7,17 @@ import {
   SelectionProcess,
 } from "./ProgramSections";
 
-export function HomePage() {
+export function HomePage({ preview = true }: { preview?: boolean }) {
   return (
     <>
       <Hero />
-      <ProgramStats />
-      <AdmissionAnnouncement />
-      <InternshipDomains />
-      <SelectionProcess />
-      <ApplicationCallToAction />
+      <div className="home-sections">
+        <ProgramStats />
+        {preview && <AdmissionAnnouncement />}
+        <InternshipDomains />
+        <SelectionProcess />
+        <ApplicationCallToAction />
+      </div>
     </>
   );
 }
